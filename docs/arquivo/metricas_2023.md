@@ -1,5 +1,7 @@
 # Definições oficiais de métricas
 
+> **OBSOLETO.** Substituído por `docs/metricas.md` em 2026-10-01. Não use para relatórios novos.
+
 Atualizado em: 2023-03-15
 Aprovado por: comitê comercial
 
