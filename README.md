@@ -1,0 +1,1 @@
+# loja-macedo-dados
